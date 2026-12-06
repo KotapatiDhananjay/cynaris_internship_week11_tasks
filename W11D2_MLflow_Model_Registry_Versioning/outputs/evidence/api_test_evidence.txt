@@ -1,0 +1,16 @@
+W11D2 - API Testing Evidence
+
+Model:
+W11D2_Cancer_Classifier
+
+Model Alias:
+champion
+
+Serving Port:
+5002
+
+API Endpoint:
+http://127.0.0.1:5002/invocations
+
+API prediction test:
+Pending confirmation. Add the actual prediction result after successfully testing the running model server.

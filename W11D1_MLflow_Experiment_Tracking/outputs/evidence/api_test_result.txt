@@ -1,0 +1,20 @@
+W11D1 - MLflow Model Serving Evidence
+
+Project: MLflow Experiment Tracking
+Model: W11D1_Best_Cancer_Classifier
+Serving URL: http://127.0.0.1:5001/invocations
+
+HTTP Method: POST
+Content-Type: application/json
+
+API Response:
+predictions
+-----------
+{0}
+
+Status: Successful
+
+Five experiments: Executed
+Model registration: Completed
+Model loading: Completed
+Model serving: Successful

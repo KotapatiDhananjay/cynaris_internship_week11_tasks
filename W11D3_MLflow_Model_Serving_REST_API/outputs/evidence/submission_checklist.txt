@@ -1,0 +1,19 @@
+W11D3 - MLflow Model Serving and REST API
+
+[ x ] MLflow experiment tracking
+[ x ] Five hyperparameter experiments
+[ x ] Experiment comparison
+[ x ] Best model registered
+[ x ] Champion model alias
+[ x ] REST API prediction successful
+[ x ] Automated tests passed
+
+[ ] Capture MLflow experiments screenshot
+[ ] Capture Model Registry screenshot
+[ ] Capture successful API response screenshot
+[ ] Complete two CIA Full Stack Mentor Mode interactions
+[ ] Complete self-review
+[ ] Make at least two descriptive Git commits
+[ ] Push branch and create Pull Request
+
+Evidence files contain actual command outputs where available.

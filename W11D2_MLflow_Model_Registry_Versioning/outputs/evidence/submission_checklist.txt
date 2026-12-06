@@ -1,0 +1,10 @@
+W11D2 - Submission Checklist
+
+[ ] MLflow UI screenshot showing five experiments
+[ ] Model Registry screenshot showing registered model and champion alias
+[ ] Successful API prediction screenshot
+[ ] Two CIA Full Stack Mentor Mode interactions
+[ ] Self-review checklist
+[ ] Minimum two Git commits
+[ ] Push branch to GitHub
+[ ] Create Pull Request

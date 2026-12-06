@@ -1,0 +1,15 @@
+W11D2 - Automated Test Evidence
+
+Command:
+python -m pytest tests -v
+
+Result:
+1 passed, 0 failed
+
+Test:
+tests/test_training.py::test_training_metrics
+
+Status: PASSED
+
+Note:
+One SQLAlchemy deprecation warning was reported. It did not affect the test result.

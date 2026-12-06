@@ -1,0 +1,14 @@
+W11D2 - MLflow Model Registry and Versioning
+
+Completed:
+1. Configured MLflow experiment tracking.
+2. Ran five hyperparameter experiments.
+3. Compared model performance.
+4. Registered the best model as W11D2_Cancer_Classifier.
+5. Created champion alias for model version 1.
+6. Verified model status as READY.
+7. Pytest result: 1 passed, 0 failed.
+
+Registered Model: W11D2_Cancer_Classifier
+Champion Alias: champion
+Model Version: 1

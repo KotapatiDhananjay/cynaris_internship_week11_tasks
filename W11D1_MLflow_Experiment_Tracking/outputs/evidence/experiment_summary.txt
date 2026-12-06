@@ -1,0 +1,13 @@
+W11D1 MLflow Experiment Tracking
+
+Experiment: W11D1_MLflow_Experiment_Tracking
+
+Hyperparameter experiments:
+1. C=0.01, max_iter=200, solver=liblinear
+2. C=0.1, max_iter=300, solver=liblinear
+3. C=1.0, max_iter=500, solver=liblinear
+4. C=10.0, max_iter=500, solver=lbfgs
+5. C=100.0, max_iter=700, solver=lbfgs
+
+Best model selection: Highest F1-score
+Model registry: W11D1_Best_Cancer_Classifier
