@@ -1,0 +1,11 @@
+ragas==0.2.15
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-chroma==0.2.5
+langchain-ollama==0.2.3
+langchain-text-splitters==0.3.9
+chromadb==1.0.20
+datasets==3.6.0
+pandas
+numpy
+pytest

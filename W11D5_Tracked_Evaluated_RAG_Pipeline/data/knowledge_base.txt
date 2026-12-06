@@ -1,0 +1,23 @@
+# RAG Knowledge Base
+
+Retrieval Augmented Generation combines information retrieval and language generation.
+
+A RAG pipeline loads documents, divides them into chunks, converts chunks into embeddings, stores the embeddings in a vector database, retrieves relevant chunks for a question, and generates an answer using the retrieved context.
+
+ChromaDB is a vector database used to store and retrieve text embeddings. Semantic search finds relevant information based on meaning rather than only exact keyword matches.
+
+LangChain provides reusable components for document loading, text splitting, embedding generation, vector stores and language model integration.
+
+LangGraph represents an AI workflow as a graph of nodes and edges. Nodes perform individual tasks, while edges control the flow between tasks.
+
+CrewAI provides agents and tasks that can work together to complete a defined objective. An agent can be assigned a role, goal and background information.
+
+Ollama allows language models to run locally. Qwen 2.5 3B can generate answers, while nomic-embed-text can create text embeddings.
+
+MLflow tracks machine learning experiments. It records parameters, metrics, artifacts and model information so experiments can be compared and reproduced.
+
+Ragas evaluates RAG applications. Faithfulness measures whether answers are supported by retrieved context. Answer relevancy measures whether answers address the questions. Context precision measures the relevance of retrieved chunks. Context recall measures whether retrieved context contains the information required by reference answers.
+
+MLOps applies software engineering practices to machine learning systems. It includes version control, testing, experiment tracking, monitoring, documentation and reproducibility.
+
+A reliable RAG system should provide relevant context, generate grounded answers, record experiment results and evaluate its quality before deployment.

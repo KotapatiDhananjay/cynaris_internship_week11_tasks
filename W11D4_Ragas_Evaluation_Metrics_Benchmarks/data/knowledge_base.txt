@@ -1,0 +1,43 @@
+# RAG and Ragas Evaluation Knowledge Base
+
+## Retrieval Augmented Generation
+Retrieval Augmented Generation, also called RAG, combines information retrieval with a language model. The retriever searches a knowledge base and supplies relevant documents to the language model. The model uses this retrieved information to generate an answer.
+
+## RAG Pipeline
+A typical RAG pipeline has five stages: document loading, text splitting, embedding generation, vector storage and retrieval, followed by answer generation. The retrieved context is included in the prompt so that the model can answer using the source information.
+
+## Document Chunking
+Chunking divides long documents into smaller pieces. Chunk size controls the approximate length of each piece. Smaller chunks can provide focused information, while larger chunks can preserve more surrounding context. Chunk overlap preserves information at the boundaries between chunks.
+
+## Embeddings
+Embeddings convert text into numerical vectors. Texts with similar meanings usually have vectors that are close in the embedding space. Semantic search uses these vectors to retrieve relevant information even when the wording of a question differs from the source document.
+
+## ChromaDB
+ChromaDB is a vector database used to store embeddings and their associated documents. It supports similarity search and can be used as a vector store in LangChain applications.
+
+## Retrieval Top K
+The retrieval k parameter controls how many document chunks are returned for a question. A small k can miss useful information. A very large k can introduce irrelevant information. The best value depends on the dataset and evaluation results.
+
+## LangChain
+LangChain provides components for building applications powered by language models. It supports document loaders, text splitters, embeddings, vector stores, retrievers and prompt templates.
+
+## Ollama
+Ollama allows language models to run locally. It can be used for local answer generation and evaluation without requiring a paid hosted model API. Qwen is a family of language models that can be run through Ollama.
+
+## Ragas Evaluation
+Ragas is a framework for evaluating retrieval augmented generation systems. It evaluates both retrieval quality and answer quality using reference answers, retrieved contexts, generated answers and evaluation models.
+
+## Faithfulness
+Faithfulness measures whether the claims in a generated answer are supported by the retrieved context. A high faithfulness score indicates fewer unsupported claims and less hallucination.
+
+## Answer Relevancy
+Answer relevancy measures whether a generated answer addresses the user's question. A relevant answer directly responds to the question instead of providing unrelated information.
+
+## Context Precision
+Context precision measures whether the retrieved context contains relevant information and whether relevant chunks are ranked appropriately. Higher context precision means less irrelevant retrieved information.
+
+## Context Recall
+Context recall measures whether the retrieved context contains the information needed to answer the reference question. Higher context recall means fewer important facts are missed.
+
+## RAG Optimisation
+RAG retrieval can be improved by adjusting chunk size, chunk overlap, embedding models and retrieval k. Evaluation metrics help identify whether the main problem is retrieval quality or answer generation quality.

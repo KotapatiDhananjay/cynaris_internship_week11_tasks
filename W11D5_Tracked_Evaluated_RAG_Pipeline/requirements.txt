@@ -1,0 +1,15 @@
+crewai
+langgraph
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-core==0.3.79
+langchain-ollama==0.3.10
+langchain-chroma==0.2.6
+langchain-text-splitters==0.3.9
+chromadb
+mlflow
+ragas==0.2.15
+datasets
+pandas
+numpy
+pytest
